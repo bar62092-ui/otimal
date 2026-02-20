@@ -1,0 +1,5 @@
+{
+  "name": "Otimizador de Jornada",
+  "description": "Uma aplicação para otimizar a jornada de trabalho com controle de estoque, comandas, financeiro, planner e mais, tudo com uma IA integrada.",
+  "requestFramePermissions": ["geolocation"]
+}
